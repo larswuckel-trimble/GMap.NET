@@ -197,7 +197,7 @@ namespace Demo.WindowsForms
                 // add my city location for demo
                 // [jokubokla]: The stuff down below doesn't work anymore either, but I leave it in case someone wants to fix it
                 GeoCoderStatusCode status;
-                var pos = MainMap.GeocodingProvider.GetPoint("Lithuania, Vilnius", out status);
+                var pos = GMapProviders.OpenStreetMap.GetPoint("Lithuania, Vilnius", out status);
 
                 if (pos != null && status == GeoCoderStatusCode.OK)
                 {
